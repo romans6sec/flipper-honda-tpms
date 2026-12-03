@@ -1,0 +1,12 @@
+App(
+    appid="honda_tpms",
+    name="Honda TPMS",
+    apptype=FlipperAppType.EXTERNAL,
+    targets=["f7"],
+    entry_point="honda_tpms_app",
+    requires=["gui"],
+    stack_size=4 * 1024,
+    fap_category="Sub-GHz",
+    fap_version="0.1",
+    fap_description="Honda TRW TPMS sensor receiver (315 MHz)",
+)
